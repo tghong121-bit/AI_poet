@@ -6,8 +6,6 @@ from langchain_openai import ChatOpenAI
 
 load_dotenv(Path(__file__).parent / ".env")
 
-st.write("API KEY 확인:", os.getenv("OPENAI_API_KEY")[:15] + "...")
-
 chat_model = ChatOpenAI(
     model="gpt-4o-mini",
     api_key=os.getenv("OPENAI_API_KEY")
